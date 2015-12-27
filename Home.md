@@ -1,4 +1,4 @@
-## Welcome to the NUTFes Group Manager Wiki!
+### Welcome to the NUTFes Group Manager Wiki!
 
 ここでは,Group-Managerに関わる情報やトラブルシューティングを記録します.  
 
