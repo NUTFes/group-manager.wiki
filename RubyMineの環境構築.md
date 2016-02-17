@@ -8,20 +8,20 @@ CUIが使えない, CUIの設定が面倒, CUIでRailsとかデバックしん�
 RubyMineは8.0.3.   
 
 ## 有料のIDEを使って開発を行う前に
-[jet brains:ruby mine](https://www.jetbrains.com/student/)に行き, 学生ライセンスを取得する.  
+[jet brains:RubyMine](https://www.jetbrains.com/student/)に行き, 学生ライセンスを取得する.  
 stnメールアドレスを入力することで認証が通る.   
 何度かのメールのやり取りの後, jet brainsアカウントを取得する.   
-その後, ruby mineをダウンロード.   
+その後, RubyMineをダウンロード.   
 
-## ruby mineを起動する
-ruby mineを起動すると, アカウントを聞かれるので先ほど取得したアカウントを入力.  
+## RubyMineを起動しリポジトリをクローン
+RubyMineを起動すると, アカウントを聞かれるので先ほど取得したアカウントを入力.  
 その後,``welcome to RubyMine``と言うウィンドウが開かれる.  
 ここで, ``Check out from Version Control``から``Github``を選ぶ.  
 ログインして, ``https://github.com/NUTFes/group-manager.git``を選択しOK.  
 必要があれば保存先のディレクトリを指定.  
 これで``git clone``が行われる.  
 
-## ruby mineでgroup-managerを動かすまで
+## RubyMineでgroup-managerを動かすまで
 RubyMineを起動すると, 速攻で怒られる.  
 これは,   
  1. Gemが足りない  
@@ -49,5 +49,18 @@ Tools -> Bundler -> update
 を叩く. 私の環境ではこれを打つと動いた.  
 これで動かなければ[ここのページ](http://qiita.com/ganta/items/53f616b48e94d989952f)を参考にする.  
 
+### DBの設定  
+Toolバーの[View]タブ -> Tool Windows -> Databaseでデータベースウィンドを開く.  
+データベースウィンドの左上の``+``をクリックして``import from sources``を選択.  
+左サイドバー:``Imported Data Sources``のうち, Rails group-manager:developmentを選択.  
+以下を入力.  
 
+```
+User: group_manager
+Password: 過去に自分が作ったPostgresqlのユーザーパスワード
+```
+これでOK.  
 
+ 試しに``Run(Ctrl+r)``でdevelop環境のサーバーを実行し,  
+ブラウザで``localhost:3000``を起動.  
+これで動作するはずである.  
