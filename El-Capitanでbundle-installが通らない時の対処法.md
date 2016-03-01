@@ -1,6 +1,12 @@
   
-## 要約
+### 実行環境
+OS X El Capitan 10.11.3  
+bundler 1.11.2  
+Gemfile (BUNDLE WITH 1.10.5)  
+ - libv8 '3.16.14.7'  
+ - therubyracer '0.12.2'   
 
+## 要約
 OS XをEl Capitanにあげてから``bundle install``がうまく通らない状態になった.  
 Gemfile, Gemfile.lockを編集し, ``bundle install libv8``を入力することで解消.  
 
