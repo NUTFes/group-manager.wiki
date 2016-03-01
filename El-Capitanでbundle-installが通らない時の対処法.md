@@ -16,6 +16,7 @@ libv8 (3.16.14.13)
 
 ```sh 
 $ rm -rf vendor/bundle 
+$ bundle install --path vendor/bundle --jobs=4
 $ bundle update libv8
 ```
 これで問題なく動作する.  
@@ -41,7 +42,7 @@ Javascriptエンジン``libv8``とそのRubyラッパー``therubyracer``がOSの
 
 ```sh
 # エラーログ
-$ bundle install --path vendor/bundle
+$ bundle install --path vendor/bundle --jobs=5
 Fetching git://github.com/activeadmin/activeadmin.git
 Fetching gem metadata from https://rubygems.org/...........
 Fetching version metadata from https://rubygems.org/...
@@ -180,7 +181,7 @@ gem 'therubyracer', '~>0.12.2'
 # 既にbundle install済みの場合は, 一度gemを消す
 $ rm -rf vendor/bundle
 
-# installを試すものの既にlibv8が入っていると怒られる
+# installを試すもののlibv8が入っていると怒られる
 $ bundle install --path vendor/bundle
 Fetching git://github.com/activeadmin/activeadmin.git
 Fetching gem metadata from https://rubygems.org/...........
@@ -289,5 +290,4 @@ Bundle updated!
 
 ```
 
-
-できた.
+この後, ``bundle exec rails s``でサーバ起動.  
