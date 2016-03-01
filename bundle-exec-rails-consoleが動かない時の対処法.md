@@ -1,0 +1,8 @@
+このページを見る.   
+(http://qiita.com/ynii/items/720b149dead8736deb83)
+
+bundlerのバージョンが大切だそうです.  
+どうやらbundler 1.11.Xとは相性が悪いらしく,  
+bundler 1.10.Xを使用する方が良いとのこと.  
+
+やり方は上記のページを参照.  
