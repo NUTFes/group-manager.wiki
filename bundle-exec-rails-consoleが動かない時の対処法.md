@@ -1,5 +1,5 @@
 実行環境
-
+ - OS X 10.11.3 (El Capitan)
  - bundler  1.11.2
 
 作業手順
