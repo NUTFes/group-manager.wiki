@@ -1,12 +1,40 @@
   
+## 要約
 
 OS XをEl Capitanにあげてから``bundle install``がうまく通らない状態になった.  
+Gemfile, Gemfile.lockを編集し, ``bundle install libv8``を入力することで解消.  
+
+```
+# Gemfile
+# libv8を追加, therubyracerをversion指定
+gem 'libv8', '3.16.14.13'   # 追加
+gem 'therubyracer', '~>0.12.2' # バージョン指定を追加
+
+# Gemfile.lock
+libv8 (3.16.14.13)
+```
+
+```sh 
+$ rm -rf vendor/bundle 
+$ bundle update libv8
+```
+これで問題なく動作する.  
+
+ちなみに...  
+下記を参照してほしいが, ``libv8``と``therubyracer``はOSに依存する.  
+人によって環境は異なるので, 個人で編集したGemfile, Gemfile.lock は  
+ **NUTFes repositoryにpush しないこと!!!**  
+
+---
+
+## 原因
 Javascriptエンジン``libv8``とそのRubyラッパー``therubyracer``がOSのversionに依存することが原因だった模様. 
 
 [OS × libv8対応表](http://ogawadaiki.com/blog/bundle-installがうまくいかない？el-capitanでのlibv8とtherubyracerのインスト/)  
 [依存の詳しい話](http://d.hatena.ne.jp/suu-g/20121222/1356189597)  
  
 以下のページを参考に``libv8``のバージョンを上げることで解消した.  
+様々なパターンのエラーログが出るようなので, 下記1つ目のエラーログを参照してほしい.  
 
 [OS X El Capitanでlibv8 / therubyracerのbundle installに失敗する問題の解決](http://qiita.com/ganta/items/53f616b48e94d989952f)  
 [bundle install / update: libv8 (therubyracer) installation fails (with native extensions)](http://stackoverflow.com/questions/8126465/bundle-install-update-libv8-therubyracer-installation-fails-with-native-ex/16573918)  
