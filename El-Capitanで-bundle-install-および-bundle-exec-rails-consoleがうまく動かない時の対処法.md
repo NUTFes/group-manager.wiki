@@ -31,7 +31,11 @@ spring 1.6.4
 また, libv8のコンパイルに以下のパッケージが必要です. 後にbrewでインストールします. 
 
  - apple-gcc42  
+ - v8-315
 
+インストール後，下記を実行します
+
+ - bundle config build.therubyracer --with-v8-dir=/usr/local/opt/v8-315
 
 ### bundle install 中にlibv8のインストールに失敗する
 
