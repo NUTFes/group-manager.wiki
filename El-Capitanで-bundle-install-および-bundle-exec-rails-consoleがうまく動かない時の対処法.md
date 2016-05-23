@@ -37,6 +37,8 @@ spring 1.6.4
 
  - bundle config build.therubyracer --with-v8-dir=/usr/local/opt/v8-315
  - bundle config build.libv8 --with-system-v8
+
+
 ### bundle install 中にlibv8のインストールに失敗する
 
 ```
