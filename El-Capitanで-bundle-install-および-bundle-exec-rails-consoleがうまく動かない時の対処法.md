@@ -12,6 +12,7 @@ rails 4.2.1
 
  - libv8
  - spring
+ - nokogiri
 
 ```
 # Gemとバージョン
@@ -27,6 +28,12 @@ therubyracer 0.12.2
 spring 1.6.4
 
 ```
+nokogiriは以下のコマンドを実行することでinstallに成功しました.
+
+```
+$ bundle config build.nokogiri --use-system-libraries
+```
+
 
 また, libv8のコンパイルに以下のパッケージが必要です. 後にbrewでインストールします. 
 
